@@ -3,7 +3,7 @@
 
 # Processo dos atores
 ## Dealbroker
-Disponibiliza ações, preço de abertura, gera relatorio de negocios e relatorio para auditoria, verifica contas abertas em outras plataformas abre e fecha o pregão.
+Disponibiliza ações, preço de abertura das ações.
 ## Cliente
 Realiza cadastro e cria ordem de compra e venda.
 
