@@ -3,7 +3,7 @@
 
 # Processo dos atores
 ## Market
-Valida cadastro do cliente, fornece relatorio individual de posição, cria carteira de ações, cria conta corrente.
+Envia cadastro do cliente para validação, fornece relatorio individual de posição, cria carteira de ações, cria conta corrente e fornece quantidade e duração das ações.
 
 ***
 
