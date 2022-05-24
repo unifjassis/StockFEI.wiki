@@ -4,8 +4,6 @@
 # Processo dos atores
 ## Dealbroker
 Disponibiliza ações, preço de abertura, gera relatorio de negocios e relatorio para auditoria, verifica contas abertas em outras plataformas abre e fecha o pregão.
-## Market
-Valida cadastro do cliente, fornece relatorio individual de posição, cria carteira de ações, cria conta corrente.
 ## Cliente
 Realiza cadastro e cria ordem de compra e venda.
 
