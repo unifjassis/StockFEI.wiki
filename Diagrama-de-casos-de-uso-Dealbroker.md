@@ -1,4 +1,4 @@
-![](https://media.discordapp.net/attachments/884563806250995720/978460709430104064/caso_de_uso_dealbroker.drawio.png)
+![Caso de uso do dealbroker](https://media.discordapp.net/attachments/884563806250995720/979168532338184212/caso_de_uso_dealbroker.png)
 ***
 
 # Processo dos atores
