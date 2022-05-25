@@ -1,4 +1,4 @@
-![](https://cdn.discordapp.com/attachments/884563806250995720/978460709681786890/caso_uso_market.drawio.png)
+![Caso de uso do market](https://media.discordapp.net/attachments/884563806250995720/979162271492214824/caso_uso_market.png)
 ***
 
 # Processo dos atores
@@ -32,3 +32,123 @@ Cadastro é realizado com sucesso.
 Nenhuma
 ## Inclusão
 Nenhuma
+***
+
+# Especificação SF002 | Criar conta corrente
+## Identificação
+SF002
+## Função
+Criar conta corrente do cliente no sistema
+## Ator(es)
+Nenhum
+## Pré-condição
+1. Cadastro ter sido realizado.
+2. Não possuir outra conta corrente.
+## Pós-condição
+Conta corrente criada com sucesso.
+## Fluxo principal
+1. Sistema verifica se existe alguma conta vinculada ao cadastro.
+2. Sistema cria uma conta corrente vinculada ao cadastro do cliente.
+3. Cliente recebe os dados.
+4. Conta corrente é criada.
+## Fluxo secundário [ERR02]
+1. Caso já exista outra conta interrompa.
+## Extenções
+Nenhuma
+## Inclusão
+Nenhuma
+***
+
+# Especificação SF003 | Validar cadastro
+## Identificação
+SF003
+## Função
+Validar se cadastro do cliente esta correto.
+## Ator(es)
+Nenhum
+## Pré-condição
+1. Cadastro ter sido realizado.
+## Pós-condição
+Cadastro validado.
+## Fluxo principal
+1. Sistema verifica cadastro.
+2. Sistema valida.
+## Fluxo secundário [ERR02]
+1. Caso cadastro com campos errados, retorne ao cadastro.
+## Extenções
+Nenhuma
+## Inclusão
+Nenhuma
+***
+
+# Especificação SF004 | Criar ordem de compra
+## Identificação
+SF004
+## Função
+Criar ordem de compra e enviar ao dealbroker.
+## Ator(es)
+1. Cliente
+2. Dealbroker
+## Pré-condição
+1. Cadastro verificado e conta corrente criada.
+## Pós-condição
+Ordem criada e enviada ao dealbroker.
+## Fluxo principal
+1. Cliente cria ordem de compra da ação.
+2. Market recebe ordem de compra.
+3. Market envia a ordem ao dealbroker
+## Fluxo secundário [ERR04]
+1. Cliente cancela ordem de compra.
+## Extenções
+Nenhuma
+## Inclusão
+Nenhuma
+***
+
+# Especificação SF005 | Criar ordem de venda
+## Identificação
+SF005
+## Função
+Criar ordem de venda e enviar ao dealbroker.
+## Ator(es)
+1. Cliente
+2. Dealbroker
+## Pré-condição
+1. Cadastro verificado e conta corrente criada.
+## Pós-condição
+Ordem criada e enviada ao dealbroker.
+## Fluxo principal
+1. Cliente cria ordem de venda da ação.
+2. Market recebe ordem de venda.
+3. Market envia a ordem ao dealbroker
+## Fluxo secundário [ERR04]
+1. Cliente cancela ordem de venda.
+## Extenções
+Nenhuma
+## Inclusão
+Nenhuma
+***
+
+# Especificação SF005 | Criar ordem de venda
+## Identificação
+SF005
+## Função
+Criar ordem de venda e enviar ao dealbroker.
+## Ator(es)
+1. Cliente
+2. Dealbroker
+## Pré-condição
+1. Cadastro verificado e conta corrente criada.
+## Pós-condição
+Ordem criada e enviada ao dealbroker.
+## Fluxo principal
+1. Cliente cria ordem de venda da ação.
+2. Market recebe ordem de venda.
+3. Market envia a ordem ao dealbroker
+## Fluxo secundário [ERR04]
+1. Cliente cancela ordem de venda.
+## Extenções
+Nenhuma
+## Inclusão
+Nenhuma
+***
