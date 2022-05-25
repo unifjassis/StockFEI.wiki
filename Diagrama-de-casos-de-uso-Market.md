@@ -73,7 +73,7 @@ Cadastro validado.
 ## Fluxo principal
 1. Sistema verifica cadastro.
 2. Sistema valida.
-## Fluxo secundário [ERR02]
+## Fluxo secundário [ERR03]
 1. Caso cadastro com campos errados, retorne ao cadastro.
 ## Extenções
 Nenhuma
