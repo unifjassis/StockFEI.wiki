@@ -3,30 +3,51 @@
 
 # Processo dos atores
 ## Market
-Envia cadastro do cliente para validação, fornece relatorio individual de posição, cria carteira de ações, cria conta corrente e fornece quantidade e duração das ações.
-
+Envia cadastro do cliente para validação e quantidade e duração das ações.
 ***
 
-# Especificação SF001 | Criar cadastro
+# Especificação SF001 | Disponibilizar ordem de compra
 ## Identificação
 SF001
 ## Função
-Criar cadastro no market
+Disponibilizar ordem de compra aos markets.
 ## Ator(es)
-Cliente
+1. Cliente
 ## Pré-condição
-1. Dados pessoais do cliente.
-2. Não ter cadastro em outra plataforma de negociação.
+1. Ordem de compra existir no market de origem.
 ## Pós-condição
-Cadastro é realizado com sucesso.
+Ordem criada e enviada aos markets.
 ## Fluxo principal
-1. Sistema solicita dados pessoais do cliente.
-2. Cliente informa os dados solicitados.
-3. Sistema envia os dados ao dealbroker para verificar se já existe cadastro em outras plataformas.
-4. Cadastro é realizado com sucesso.
+1. Market envia ordem de compra da ação.
+2. Delabroker recebe ordem de compra.
+3. Dealbroker envia a ordem aos markets.
 ## Fluxo secundário [ERR01]
-1. Caso já exista outra conta interrompa cadastro.
+1. Cliente cancela ordem de compra.
 ## Extenções
 Nenhuma
 ## Inclusão
 Nenhuma
+***
+
+# Especificação SF002 | Disponibilizar ordem de venda
+## Identificação
+SF002
+## Função
+Disponibilizar ordem de venda aos markets.
+## Ator(es)
+1. Cliente
+## Pré-condição
+1. Ordem de venda existir no market de origem.
+## Pós-condição
+Ordem criada e enviada aos markets.
+## Fluxo principal
+1. Market envia ordem de venda da ação.
+2. Delabroker recebe ordem de venda.
+3. Dealbroker envia a ordem aos markets.
+## Fluxo secundário [ERR01]
+1. Cliente cancela ordem de venda.
+## Extenções
+Nenhuma
+## Inclusão
+Nenhuma
+***
