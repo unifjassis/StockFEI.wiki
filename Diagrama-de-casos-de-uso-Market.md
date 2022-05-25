@@ -121,7 +121,7 @@ Ordem criada e enviada ao dealbroker.
 1. Cliente cria ordem de venda da ação.
 2. Market recebe ordem de venda.
 3. Market envia a ordem ao dealbroker
-## Fluxo secundário [ERR04]
+## Fluxo secundário [ERR05]
 1. Cliente cancela ordem de venda.
 ## Extenções
 Nenhuma
@@ -129,24 +129,89 @@ Nenhuma
 Nenhuma
 ***
 
-# Especificação SF005 | Criar ordem de venda
+# Especificação SF006 | Criar carteira de ações
 ## Identificação
-SF005
+SF006
 ## Função
-Criar ordem de venda e enviar ao dealbroker.
+Criar carteira de ações do cliente.
 ## Ator(es)
-1. Cliente
-2. Dealbroker
+Nenhum
 ## Pré-condição
 1. Cadastro verificado e conta corrente criada.
 ## Pós-condição
-Ordem criada e enviada ao dealbroker.
+Carteira de ações criada.
 ## Fluxo principal
-1. Cliente cria ordem de venda da ação.
-2. Market recebe ordem de venda.
-3. Market envia a ordem ao dealbroker
-## Fluxo secundário [ERR04]
-1. Cliente cancela ordem de venda.
+1. Sistema utiliza os dados do cadastro para criar carteira de ações.
+2. Sistema cria a carteira de ações.
+## Fluxo secundário [ERR06]
+Nenhum
+## Extenções
+Nenhuma
+## Inclusão
+Nenhuma
+***
+
+# Especificação SF007 | Disponibilizar ações
+## Identificação
+SF007
+## Função
+Informar ações disponiveis para negociação.
+## Ator(es)
+Dealbroker
+## Pré-condição
+1. Ação existe no dealbroker.
+## Pós-condição
+Ação existe no market.
+## Fluxo principal
+1. Sistema recebe ações disponiveis no dealbroker.
+2. Sistema distribui no market.
+## Fluxo secundário [ERR07]
+Nenhum
+## Extenções
+Nenhuma
+## Inclusão
+Nenhuma
+***
+
+# Especificação SF008 | Disponibilizar preço de abertura da ação
+## Identificação
+SF008
+## Função
+Informar preço inicial daquela ação.
+## Ator(es)
+Dealbroker
+## Pré-condição
+1. Ação existe no dealbroker.
+2. Valor inicial já ter sido definido no dealbroker.
+## Pós-condição
+Valor inicial é definido no market.
+## Fluxo principal
+1. Sistema recebe valor inicial da determinada ação no dealbroker.
+2. Sistema define valor inicial no market.
+## Fluxo secundário [ERR08]
+Nenhum
+## Extenções
+Nenhuma
+## Inclusão
+Nenhuma
+***
+
+# Especificação SF009 | Relatorio de posição do cliente
+## Identificação
+SF009
+## Função
+Informar ao cliente situação da sua carteira de ações.
+## Ator(es)
+Nenhum
+## Pré-condição
+Nenhuma
+## Pós-condição
+Relatorio é gerado informando situação das carteiras de ações.
+## Fluxo principal
+1. Sistema cria relatorio com todas as informações da carteira de ações do cliente.
+2. Sistema envia relatorio ao cliente.
+## Fluxo secundário [ERR09]
+Nenhum
 ## Extenções
 Nenhuma
 ## Inclusão
