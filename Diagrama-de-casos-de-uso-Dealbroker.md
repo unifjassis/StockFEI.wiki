@@ -51,3 +51,26 @@ Nenhuma
 ## Inclusão
 Nenhuma
 ***
+
+# Especificação SF001 | Disponibilizar ordem de compra
+## Identificação
+SF001
+## Função
+Disponibilizar ordem de compra aos markets.
+## Ator(es)
+1. Cliente
+## Pré-condição
+1. Ordem de compra existir no market de origem.
+## Pós-condição
+Ordem criada e enviada aos markets.
+## Fluxo principal
+1. Market envia ordem de compra da ação.
+2. Delabroker recebe ordem de compra.
+3. Dealbroker envia a ordem aos markets.
+## Fluxo secundário [ERR01]
+1. Cliente cancela ordem de compra.
+## Extenções
+Nenhuma
+## Inclusão
+Nenhuma
+***
